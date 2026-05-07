@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlackBox - Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: #e0e0e0;
+      background: #0a0a0a;
+      padding: 20px;
+    }
+    .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+    h1 { font-size: 2em; margin-bottom: 8px; color: #ffffff; }
+    h2 { font-size: 1.4em; margin-top: 36px; margin-bottom: 12px; color: #c084fc; border-bottom: 1px solid #1a1a2e; padding-bottom: 8px; }
+    h3 { font-size: 1.1em; margin-top: 20px; margin-bottom: 8px; color: #d4d4d8; }
+    p { margin-bottom: 14px; color: #a1a1aa; }
+    ul { margin-bottom: 14px; padding-left: 24px; }
+    li { margin-bottom: 6px; color: #a1a1aa; }
+    strong { color: #e0e0e0; }
+    .effective { color: #71717a; font-size: 0.9em; margin-bottom: 30px; }
+    .highlight { background: #1a1a2e; border-left: 3px solid #c084fc; padding: 14px 18px; margin: 16px 0; border-radius: 4px; }
+    .highlight p { margin-bottom: 0; }
+    a { color: #c084fc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+    th, td { text-align: left; padding: 10px 14px; border: 1px solid #27272a; }
+    th { background: #18181b; color: #d4d4d8; font-weight: 600; }
+    td { color: #a1a1aa; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; font-weight: 600; }
+    .badge-no { background: #1c1917; color: #22c55e; }
+    .badge-yes { background: #1c1917; color: #f59e0b; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>BlackBox Privacy Policy</h1>
+    <p class="effective">Effective Date: May 7, 2026 &nbsp;|&nbsp; Last Updated: May 7, 2026</p>
+
+    <div class="highlight">
+      <p><strong>Summary:</strong> BlackBox is built on a zero-knowledge architecture. We cannot read your messages, view your photos, or access your encryption keys. All encryption happens on your device. We collect the absolute minimum data required to operate the service.</p>
+    </div>
+
+    <h2>1. Introduction</h2>
+    <p>BlackBox ("we", "our", or "the App") is an encrypted camera, media vault, and messaging application designed for maximum privacy. This Privacy Policy describes how we collect, use, and protect your information when you use the BlackBox mobile application.</p>
+    <p>By using BlackBox, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the App.</p>
+
+    <h2>2. Information We Collect</h2>
+
+    <h3>2.1 Information You Provide</h3>
+    <table>
+      <tr>
+        <th>Data</th>
+        <th>What We Store</th>
+        <th>Purpose</th>
+      </tr>
+      <tr>
+        <td><strong>Username (Alias)</strong></td>
+        <td>Your chosen display name</td>
+        <td>Identify you to other users for friend requests and messaging</td>
+      </tr>
+      <tr>
+        <td><strong>Public Keys</strong></td>
+        <td>Ed25519 signing key and X25519 encryption key</td>
+        <td>Enable end-to-end encrypted communication and request authentication</td>
+      </tr>
+    </table>
+
+    <h3>2.2 Information We Do NOT Collect or Store</h3>
+    <ul>
+      <li><strong>Passwords</strong> — Your password never leaves your device. It is used locally to derive an encryption key via PBKDF2-SHA256 (200,000 iterations).</li>
+      <li><strong>Private Keys</strong> — Your private encryption and signing keys are generated and stored exclusively on your device in encrypted form.</li>
+      <li><strong>Photos, Videos, or Files</strong> — All media is encrypted on your device using AES-256 before storage. We never have access to unencrypted media.</li>
+      <li><strong>Message Content</strong> — Messages are end-to-end encrypted using X25519 ECDH key exchange. The server relays encrypted blobs and cannot decrypt them.</li>
+      <li><strong>Location Data</strong> — We do not request or collect location information.</li>
+      <li><strong>Contacts</strong> — We do not access or upload your device contacts.</li>
+      <li><strong>IP Addresses</strong> — We do not log or store IP addresses.</li>
+      <li><strong>Device Identifiers</strong> — We do not collect device IDs, IDFA, or fingerprint your device.</li>
+      <li><strong>Browsing or Usage Analytics</strong> — We do not use any analytics, tracking, or telemetry services.</li>
+    </ul>
+
+    <h3>2.3 Automatically Processed Data</h3>
+    <table>
+      <tr>
+        <th>Data</th>
+        <th>Stored?</th>
+        <th>Details</th>
+      </tr>
+      <tr>
+        <td><strong>Push Notification Token</strong></td>
+        <td><span class="badge badge-yes">If Enabled</span></td>
+        <td>An opaque device token issued by Apple Push Notification service (APNs). Stored only while notifications are enabled. Deleted immediately when you disable notifications, log out, or delete your account.</td>
+      </tr>
+      <tr>
+        <td><strong>Encrypted Message Blobs</strong></td>
+        <td><span class="badge badge-yes">Temporarily</span></td>
+        <td>End-to-end encrypted messages are stored on the server only until the recipient retrieves them, after which they are deleted.</td>
+      </tr>
+    </table>
+
+    <h2>3. Device Permissions</h2>
+    <p>BlackBox may request the following device permissions. Each is optional and requested only when you use the relevant feature:</p>
+    <table>
+      <tr>
+        <th>Permission</th>
+        <th>Purpose</th>
+        <th>When Requested</th>
+      </tr>
+      <tr>
+        <td><strong>Camera</strong></td>
+        <td>Capture photos directly into the encrypted vault</td>
+        <td>When you open the camera feature</td>
+      </tr>
+      <tr>
+        <td><strong>Photo Library (Read)</strong></td>
+        <td>Import existing photos into the encrypted vault</td>
+        <td>When you choose to import photos</td>
+      </tr>
+      <tr>
+        <td><strong>Photo Library (Write)</strong></td>
+        <td>Export decrypted photos to your device library</td>
+        <td>When you explicitly choose to export a photo</td>
+      </tr>
+      <tr>
+        <td><strong>Microphone</strong></td>
+        <td>Record voice messages (end-to-end encrypted)</td>
+        <td>When you use voice messaging</td>
+      </tr>
+      <tr>
+        <td><strong>Notifications</strong></td>
+        <td>Receive alerts for new messages or friend requests</td>
+        <td>When you enable notifications in settings</td>
+      </tr>
+    </table>
+    <p>Denying any permission will not prevent you from using other features of the App.</p>
+
+    <h2>4. Encryption &amp; Security</h2>
+
+    <h3>4.1 Data at Rest (On Your Device)</h3>
+    <ul>
+      <li>All vault items (photos, videos, files) are encrypted with <strong>AES-256-CBC</strong> with <strong>HMAC-SHA256</strong> authentication (encrypt-then-MAC).</li>
+      <li>Your master encryption key is derived from your password using <strong>PBKDF2-SHA256</strong> with a unique 16-byte random salt and 200,000 iterations.</li>
+      <li>The master key is sealed and stored in the device's secure enclave (iOS Keychain via Expo SecureStore).</li>
+    </ul>
+
+    <h3>4.2 Data in Transit (Messages)</h3>
+    <ul>
+      <li>Each message uses a unique <strong>X25519 ECDH</strong> ephemeral key exchange combined with <strong>HKDF-SHA256</strong> to derive a per-message symmetric key.</li>
+      <li>Messages are sealed with AES-256-CBC + HMAC-SHA256 before transmission.</li>
+      <li>The server only processes encrypted blobs — it never has access to message plaintext.</li>
+      <li>All API communication uses HTTPS (TLS 1.2+).</li>
+    </ul>
+
+    <h3>4.3 Authentication</h3>
+    <ul>
+      <li>API requests are authenticated using <strong>Ed25519 digital signatures</strong> with timestamp and nonce to prevent replay attacks.</li>
+      <li>No passwords or tokens are transmitted — only cryptographic signatures that prove key ownership.</li>
+    </ul>
+
+    <h2>5. Data Sharing &amp; Third Parties</h2>
+
+    <div class="highlight">
+      <p><strong>We do not sell, share, rent, or trade your personal information with any third parties.</strong></p>
+    </div>
+
+    <h3>5.1 No Third-Party Services</h3>
+    <p>BlackBox does not integrate with:</p>
+    <ul>
+      <li>Analytics platforms (no Google Analytics, Mixpanel, Amplitude, etc.)</li>
+      <li>Advertising networks or ad tracking</li>
+      <li>Social media SDKs</li>
+      <li>Crash reporting services (no Sentry, Crashlytics, etc.)</li>
+      <li>Cloud storage providers</li>
+    </ul>
+
+    <h3>5.2 User-Initiated Sharing</h3>
+    <p>If you explicitly choose to share a file from the vault using your device's share sheet, the file is temporarily decrypted for that action only. A warning is displayed before sharing: <em>"This file may leave BlackBox protection. Once shared, BlackBox cannot control how the receiving app or person stores or handles it."</em></p>
+
+    <h3>5.3 Push Notifications</h3>
+    <p>Push notifications are delivered via Apple Push Notification service (APNs). Notification payloads contain only generic alerts (e.g., "New Message") and never include message content, sender identity, or any personal data.</p>
+
+    <h2>6. Data Retention</h2>
+    <ul>
+      <li><strong>Messages:</strong> Encrypted message blobs are stored on the server only until retrieved by the recipient, then permanently deleted.</li>
+      <li><strong>Friend Requests:</strong> Stored until accepted or declined, then deleted.</li>
+      <li><strong>Account Data:</strong> Your alias and public keys are stored for as long as your account exists.</li>
+      <li><strong>Vault Data:</strong> Stored exclusively on your device in encrypted form. Never uploaded to any server.</li>
+    </ul>
+
+    <h2>7. Account Deletion</h2>
+    <p>You can permanently delete your account at any time from the App's Settings screen using the <strong>"Burn Account"</strong> feature. This action:</p>
+    <ul>
+      <li>Permanently deletes your alias, public keys, and any pending messages from the server.</li>
+      <li>Removes all locally stored encrypted data from your device.</li>
+      <li>Unregisters your push notification token.</li>
+      <li>This action is <strong>irreversible</strong> — there is no account recovery after deletion.</li>
+    </ul>
+
+    <h2>8. iCloud &amp; Device Backup</h2>
+    <p>BlackBox is configured to <strong>exclude vault data from iCloud backups and device backups</strong>. Your encrypted files remain solely on the device and are not included in any automatic backup process.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>BlackBox is not intended for use by children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can take appropriate action.</p>
+
+    <h2>10. International Data</h2>
+    <p>Our server infrastructure may process your encrypted data (alias, public keys, encrypted message blobs) in the United States. Because all sensitive data is end-to-end encrypted before it reaches our servers, the actual content of your communications and files is never accessible to us regardless of server location.</p>
+
+    <h2>11. Your Rights</h2>
+    <p>Depending on your jurisdiction, you may have the following rights:</p>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the data we hold about you (limited to your alias and public keys — we hold no other identifiable data).</li>
+      <li><strong>Deletion:</strong> Delete your account and all associated data at any time via the Burn Account feature.</li>
+      <li><strong>Portability:</strong> Export your vault data from the App at any time.</li>
+      <li><strong>Objection:</strong> You may disable push notifications at any time, which removes your notification token from our servers.</li>
+    </ul>
+
+    <h2>12. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last Updated" date at the top of this page. We encourage you to review this Privacy Policy periodically. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>13. Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:</p>
+    <p><strong>Email:</strong> <a href="mailto:jesse_matterson@hotmail.com">jesse_matterson@hotmail.com</a></p>
+
+    <div class="highlight" style="margin-top: 36px;">
+      <p><strong>Our Commitment:</strong> BlackBox is built on the principle that your private data should remain private. We use zero-knowledge architecture so that even we cannot access your content. No analytics. No tracking. No compromises.</p>
+    </div>
+
+    <p style="margin-top: 40px; color: #52525b; font-size: 0.85em; text-align: center;">&copy; 2026 BlackBox. All rights reserved.</p>
+  </div>
+</body>
+</html>
